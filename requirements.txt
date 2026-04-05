@@ -1,0 +1,14 @@
+numpy
+pillow
+opencv-python
+imageio
+matplotlib
+scikit-learn
+pandas
+seaborn
+torch
+torchvision
+tqdm
+moviepy
+ptflops
+torchsummary
